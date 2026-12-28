@@ -85,7 +85,7 @@ verweist aber auf eine eigenständige Seite statt auf einen Fragenkatalog.
 > unverändert stehen; die Beschreibung unten gilt für diesen Stand.
 
 `algorithmen/baukasten/` ist kein Check, sondern ein eigenes Werkzeug (reines
-HTML/CSS/JS, keine Bibliotheken, es wird nichts gesendet). Bausteine werden per
+HTML/CSS/JS, keine Bibliotheken, Programme bleiben im Browser). Bausteine werden per
 Drag and Drop (Maus und Touch) oder per Antippen/Tastatur ins Struktogramm
 gesetzt; der Käfer führt das Programm auf einem Feld aus.
 
@@ -145,3 +145,9 @@ Repo öffentlich. Die leere Datei `.nojekyll` im Root muss bestehen bleiben.
 python -m http.server 8000
 ```
 … und `http://localhost:8000/` öffnen.
+
+## Besucherstatistik
+
+[GoatCounter](https://www.goatcounter.com/) zählt die Aufrufe, ohne Cookies und ohne gespeicherte IP-Adressen (Zeile im `<head>` jeder Seite, auch in neue Checks übernehmen).
+Auswertung: <https://nksa.goatcounter.com> (Anmeldung nötig), dort nach `/checks/` filtern. Lokale Vorschauen werden
+nicht gezählt. Das eigene Gerät nimmt man aus, indem man eine Seite einmal mit `#toggle-goatcounter` am Ende der Adresse aufruft.
